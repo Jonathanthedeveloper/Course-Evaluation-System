@@ -142,6 +142,4 @@ docker compose down -v
 - Port conflicts: override defaults in a `.env` file before starting the stack.
 - Frontend development only: run `npm run dev` or `bunx vite`, and set `VITE_CONVEX_URL` so the frontend can reach the backend.
 
-If you want, I can add a `.env.example` (without secrets) or a small PowerShell script to start the stack and stream logs.
-
 
